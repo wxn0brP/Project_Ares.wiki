@@ -1,4 +1,4 @@
-Witaj w wiki Projektu Ares!
+Witaj w wiki Projektu Ares! (Premiera 27.11.2022r)
 
 ***
 
