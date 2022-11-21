@@ -8,4 +8,5 @@ Witaj w wiki Projektu Ares!
 @wxn0brP
 
 ## Osoby które dołożyły swoją cegiełkę
-@Kierownik123
+@Kierownik123 - wygląd, dzialanie
+@Siege908 - grafika
